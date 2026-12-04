@@ -3,26 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Retirar esta etiqueta robots el día que el sitio pase a su dominio definitivo -->
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Evita parpadeo blanco al recargar si el modo oscuro está activo -->
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+
     <!-- SEO Principal -->
-    <title>Sergio Jaimes | Abogado Civil, Penal, Familiar y Laboral en Chinácota</title>
-    <meta name="description" content="Asesoría legal confiable y eficaz en Chinácota y Norte de Santander. Más de 10 años de experiencia defendiendo sus derechos en derecho civil, familiar, laboral y penal.">
-    <link rel="canonical" href="https://silvaycolmenaresabogados.com/">
-    
-    <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+    <title>Sergio Jaimes | Abogado Civil, Familiar, Laboral y Penal en Chinácota</title>
+    <meta name="description" content="Asesoría y representación jurídica en Chinácota y Norte de Santander. Más de 10 años de experiencia en derecho civil, familiar, laboral y penal.">
+    <link rel="canonical" href="https://sergiojaimesabogado.com/">
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
     <meta property="og:locale" content="es_CO">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://silvaycolmenaresabogados.com/">
-    <meta property="og:title" content="Sergio Jaimes | Abogado Civil, Penal y Laboral en Chinácota">
-    <meta property="og:description" content="Protegemos sus derechos cuando más lo necesita. Primera evaluación gratuita con más de 10 años de experiencia.">
-    <meta property="og:image" content="https://silvaycolmenaresabogados.com/img/perfil.jpg">
-    <meta property="og:image:alt" content="Abogado Sergio Jaimes en su despacho en Chinácota">
-    
+    <meta property="og:url" content="https://sergiojaimesabogado.com/">
+    <meta property="og:title" content="Sergio Jaimes | Abogado Civil, Familiar, Laboral y Penal en Chinácota">
+    <meta property="og:description" content="Defensa jurídica transparente y rigurosa en Chinácota y Norte de Santander. Solicite su evaluación inicial sin costo.">
+    <meta property="og:image" content="https://sergiojaimesabogado.com/img/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Abogado Sergio Jaimes - Asesoría Legal en Chinácota">
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Sergio Jaimes | Abogado en Chinácota">
-    <meta name="twitter:description" content="Protegemos sus derechos cuando más lo necesita. Asesoría legal confiable y efectiva.">
-    <meta name="twitter:image" content="https://silvaycolmenaresabogados.com/img/perfil.jpg">
-    
+    <meta name="twitter:description" content="Asesoría y representación jurídica confiable en Chinácota y Norte de Santander.">
+    <meta name="twitter:image" content="https://sergiojaimesabogado.com/img/og-cover.jpg">
+
     <!-- Schema.org: LegalService + FAQPage -->
     <script type="application/ld+json">
     {
@@ -30,11 +46,11 @@
       "@graph": [
         {
           "@type": "LegalService",
-          "@id": "https://silvaycolmenaresabogados.com/#legalservice",
+          "@id": "https://sergiojaimesabogado.com/#legalservice",
           "name": "Sergio Jaimes - Asesoría Legal",
           "description": "Servicios jurídicos especializados en Derecho Civil, Familiar, Laboral y Penal en Chinácota y Norte de Santander.",
-          "image": "https://silvaycolmenaresabogados.com/img/perfil.jpg",
-          "url": "https://silvaycolmenaresabogados.com/",
+          "image": "https://sergiojaimesabogado.com/img/perfil.jpg",
+          "url": "https://sergiojaimesabogado.com/",
           "telephone": "+573124677592",
           "email": "jaimessergio707@gmail.com",
           "priceRange": "$$",
@@ -93,14 +109,14 @@
         },
         {
           "@type": "FAQPage",
-          "@id": "https://silvaycolmenaresabogados.com/#faq",
+          "@id": "https://sergiojaimesabogado.com/#faq",
           "mainEntity": [
             {
               "@type": "Question",
               "name": "¿La primera evaluación de mi caso tiene costo?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "La primera evaluación inicial de su caso no tiene costo. Escucharemos su situación, revisaremos la viabilidad jurídica y le indicaremos los pasos a seguir."
+                "text": "La primera evaluación inicial de su caso no tiene costo. Escucharemos su situación, revisaremos la viabilidad jurídica y le indicaremos los pasos a seguir junto con una propuesta clara de honorarios."
               }
             },
             {
@@ -108,15 +124,15 @@
               "name": "¿Cómo me mantendrán informado de mi proceso?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Mantenemos comunicación constante vía WhatsApp, correo electrónico o llamadas telefónicas, según su preferencia, informando cada actuación procesal."
+                "text": "Mantenemos comunicación constante vía WhatsApp, correo electrónico o llamadas telefónicas, según su preferencia, reportando cada actuación ante juzgados o entidades."
               }
             },
             {
               "@type": "Question",
-              "name": "¿Atienden casos de urgencia?",
+              "name": "¿Atienden casos de urgencia o fuera de Chinácota?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Sí, entendemos que existen situaciones penales, laborales o familiares que requieren reacción inmediata. Puede marcar la casilla de urgencia en el formulario o llamarnos directamente."
+                "text": "Sí, atendemos situaciones penales, familiares o laborales urgentes y gestionamos trámites en Cúcuta y municipios de Norte de Santander."
               }
             }
           ]
@@ -128,26 +144,74 @@
     <link rel="shortcut icon" href="./img/icon.png" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
 
-    <header class="navbar">
+    <header class="navbar" id="navbar">
         <div class="container">
-            <a href="#inicio" class="logo">Sergio Jaimes</a>
+            <a href="#inicio" class="logo">
+                <span class="logo-name">Sergio Jaimes</span>
+                <span class="logo-tag">Abogado Litigante</span>
+            </a>
+
             <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
                 <a href="#inicio">Inicio</a>
                 <a href="#sobre-mi">Perfil</a>
                 <a href="#servicios">Servicios</a>
+                <a href="#proceso">Proceso</a>
                 <a href="#testimonios">Opiniones</a>
                 <a href="#ubicacion">Ubicación</a>
-                <a href="#contacto" class="btn-nav">Contacto</a>
+                <a href="#contacto" class="btn-nav">Evaluación Gratuita</a>
             </nav>
-            <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
-                <i class="fas fa-bars" aria-hidden="true"></i>
-            </button>
+
+            <div class="nav-actions">
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="themeToggle"
+                    aria-label="Activar modo oscuro"
+                    aria-pressed="false"
+                    title="Cambiar entre modo claro y oscuro"
+                >
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-stars" aria-hidden="true">
+                            <span class="star star-1"></span>
+                            <span class="star star-2"></span>
+                            <span class="star star-3"></span>
+                        </span>
+                        <span class="theme-toggle-thumb" aria-hidden="true">
+                            <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="4"></circle>
+                                <line x1="12" y1="2" x2="12" y2="4"></line>
+                                <line x1="12" y1="20" x2="12" y2="22"></line>
+                                <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+                                <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+                                <line x1="2" y1="12" x2="4" y2="12"></line>
+                                <line x1="20" y1="12" x2="22" y2="12"></line>
+                                <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+                                <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+                            </svg>
+                            <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </span>
+                    </span>
+                </button>
+
+                <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                    <svg class="icon-menu" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="icon-close" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -156,138 +220,294 @@
         <section id="inicio" class="hero">
             <div class="hero-overlay"></div>
             <div class="container hero-content">
-                <h1>Protegemos sus derechos cuando más lo necesita</h1>
-                <p>Más de 10 años defendiendo los intereses de nuestros clientes en Chinácota y Norte de Santander con rigor jurídico y transparencia.</p>
+                <p class="hero-eyebrow">Asesoría y Representación Jurídica · Chinácota, Norte de Santander</p>
+                <h1>Protegemos sus derechos con rigor jurídico y transparencia</h1>
+                <p>Más de 10 años defendiendo el patrimonio, la familia y la tranquilidad de nuestros clientes en Chinácota, Cúcuta y todo el departamento.</p>
                 <div class="hero-buttons">
-                    <a href="#contacto" class="btn btn-primary">Evaluación Gratuita</a>
-                    <a href="tel:+573124677592" class="btn btn-outline"><i class="fas fa-phone" aria-hidden="true"></i> Llamar Ahora</a>
+                    <a href="#contacto" class="btn btn-primary">Solicitar Evaluación Gratuita</a>
+                    <a href="tel:+573124677592" class="btn btn-outline">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        Llamar Ahora
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- BARRA DE CONFIANZA / ESTADÍSTICAS -->
+        <!-- BARRA DE CONFIANZA -->
         <div class="trust-bar">
             <div class="container trust-grid">
-                <div class="trust-item"><i class="fas fa-briefcase" aria-hidden="true"></i> <span>Más de 10 años de experiencia</span></div>
-                <div class="trust-item"><i class="fas fa-users" aria-hidden="true"></i> <span>300+ clientes asesorados</span></div>
-                <div class="trust-item"><i class="fas fa-bolt" aria-hidden="true"></i> <span>Respuesta en menos de 30 min (horario hábil)</span></div>
+                <div class="trust-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                    </svg>
+                    <span>Más de 10 años de trayectoria</span>
+                </div>
+                <div class="trust-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <span>300+ clientes asesorados</span>
+                </div>
+                <div class="trust-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span>Respuesta en menos de 30 min (horario hábil)</span>
+                </div>
             </div>
         </div>
 
-        <!-- SOBRE MÍ -->
-        <section id="sobre-mi" class="about-section">
+        <!-- PERFIL PROFESIONAL -->
+        <section id="sobre-mi" class="section-light">
             <div class="container about-container">
                 <div class="about-image">
-                    <img src="./img/perfil.jpg" alt="Abogado Sergio Jaimes en su despacho" width="450" height="540" loading="lazy">
+                    <img src="./img/perfil.jpg" alt="Abogado Sergio Jaimes en su despacho de Chinácota" width="450" height="540" loading="lazy">
                 </div>
                 <div class="about-text">
-                    <h2>Abogado Sergio Jaimes</h2>
-                    <p class="subtitle">Experiencia, tarjeta profesional vigente y dedicación exclusiva a su caso.</p>
-                    <p>Soy abogado litigante y asesor jurídico establecido en Chinácota, con cobertura en trámites y audiencias en todo Norte de Santander. A lo largo de mi trayectoria he liderado cientos de procesos con rigor técnico y alto nivel de resolución.</p>
-                    <p>Entiendo que enfrentar un proceso legal genera incertidumbre. Mi compromiso es brindarle claridad desde la primera evaluación, trazando una estrategia jurídica seria, honesta y enfocada en proteger su patrimonio y tranquilidad.</p>
-                    <div class="values">
-                        <span><i class="fas fa-check-circle" aria-hidden="true"></i> Transparencia total en honorarios y viabilidad</span>
-                        <span><i class="fas fa-check-circle" aria-hidden="true"></i> Reserva profesional y confidencialidad absoluta</span>
-                        <span><i class="fas fa-check-circle" aria-hidden="true"></i> Seguimiento continuo de cada etapa procesal</span>
+                    <span class="section-eyebrow">Perfil Profesional</span>
+                    <h2 class="text-left">Abogado Sergio Jaimes</h2>
+                    <div class="credential-badge">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <polyline points="9 12 11 14 15 10"></polyline>
+                        </svg>
+                        <span>Abogado Titulado y Litigante · Tarjeta Profesional Vigente (C.S. de la Judicatura)</span>
                     </div>
+                    <p>Establecido en Chinácota con cobertura activa en juzgados y entidades de Cúcuta y Norte de Santander. A lo largo de más de una década de ejercicio profesional he liderado procesos civiles, familiares, laborales y penales con estricto rigor técnico.</p>
+                    <p>Enfrentar un conflicto legal genera incertidumbre. Mi compromiso es ofrecerle un diagnóstico jurídico claro desde la primera reunión, explicándole los escenarios reales de su caso y trazando una estrategia honesta orientada a proteger sus derechos.</p>
+                    <ul class="values-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Transparencia total en honorarios y viabilidad del proceso</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Reserva profesional y confidencialidad absoluta</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Reportes oportunos en cada etapa procesal</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- SERVICIOS -->
-        <section id="servicios" class="services-section">
+        <!-- ÁREAS DE PRÁCTICA -->
+        <section id="servicios" class="section-tint">
             <div class="container">
+                <span class="section-eyebrow center">Especialidades</span>
                 <h2>Nuestras Áreas de Práctica</h2>
-                <p class="section-desc">Atención especializada para resolver sus conflictos legales con el mayor rigor jurídico.</p>
+                <p class="section-desc">Representación legal integral para personas naturales y empresas en Norte de Santander.</p>
                 <div class="services-grid">
-                    <div class="service-card">
-                        <i class="fas fa-balance-scale" aria-hidden="true"></i>
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3v18"></path>
+                                <path d="M5 7h14"></path>
+                                <path d="M5 7l-3 6h6l-3-6z"></path>
+                                <path d="M19 7l-3 6h6l-3-6z"></path>
+                                <path d="M8 21h8"></path>
+                            </svg>
+                        </div>
                         <h3>Derecho Civil</h3>
-                        <p>Contratos, reclamaciones de deudas, sucesiones y herencias, arrendamientos y saneamiento de propiedad.</p>
-                        <a href="#contacto" class="btn-more" data-area="Civil">Más información <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-users" aria-hidden="true"></i>
+                        <p>Elaboración y revisión de contratos, cobro ejecutivo de deudas, sucesiones y herencias, arrendamientos y saneamiento de inmuebles.</p>
+                        <a href="#contacto" class="btn-more" data-area="Civil">
+                            Consultar caso civil
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
                         <h3>Derecho Familiar</h3>
-                        <p>Divorcios, custodia y regulación de visitas, fijación o exoneración de cuotas alimentarias y capitulaciones.</p>
-                        <a href="#contacto" class="btn-more" data-area="Familiar">Más información <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-briefcase" aria-hidden="true"></i>
+                        <p>Divorcios de mutuo acuerdo o contenciosos, custodia y régimen de visitas, fijación o exoneración de alimentos y liquidación conyugal.</p>
+                        <a href="#contacto" class="btn-more" data-area="Familiar">
+                            Consultar caso familiar
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
                         <h3>Derecho Laboral</h3>
-                        <p>Defensa del trabajador y empleador, despidos sin justa causa, liquidaciones, seguridad social y acoso laboral.</p>
-                        <a href="#contacto" class="btn-more" data-area="Laboral">Más información <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-gavel" aria-hidden="true"></i>
+                        <p>Defensa de trabajadores y empleadores, indemnizaciones por despido sin justa causa, reliquidación de prestaciones y seguridad social.</p>
+                        <a href="#contacto" class="btn-more" data-area="Laboral">
+                            Consultar caso laboral
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14.5 2L20 7.5 7.5 20 2 14.5 14.5 2z"></path>
+                                <path d="M12 10l4 4"></path>
+                                <path d="M3 21h18"></path>
+                            </svg>
+                        </div>
                         <h3>Derecho Penal</h3>
-                        <p>Defensa técnica en audiencias, delitos contra el patrimonio y la integridad, apelaciones y representación de víctimas.</p>
-                        <a href="#contacto" class="btn-more" data-area="Penal">Más información <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        <p>Defensa técnica en audiencias preliminares y de juicio, delitos contra el patrimonio y la integridad, apelaciones y representación de víctimas.</p>
+                        <a href="#contacto" class="btn-more" data-area="Penal">
+                            Consultar caso penal
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESO DE ATENCIÓN EN 3 PASOS -->
+        <section id="proceso" class="section-light">
+            <div class="container">
+                <span class="section-eyebrow center">Metodología de Trabajo</span>
+                <h2>¿Cómo manejamos su caso?</h2>
+                <p class="section-desc">Un procedimiento claro desde el primer contacto para que tome decisiones informadas.</p>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <span class="step-number">01</span>
+                        <h3>Evaluación Inicial sin Costo</h3>
+                        <p>Revisamos los hechos y documentos clave de su caso en consulta presencial o virtual para determinar su viabilidad legal.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-number">02</span>
+                        <h3>Estrategia y Honorarios Claros</h3>
+                        <p>Le presentamos la ruta jurídica recomendada, los tiempos estimados y una propuesta escrita y transparente de honorarios.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-number">03</span>
+                        <h3>Representación y Seguimiento</h3>
+                        <p>Asumimos su defensa ante juzgados o entidades y le mantenemos informado de cada avance procesal por su canal preferido.</p>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- TESTIMONIOS -->
-        <section id="testimonios" class="testimonials-section">
+        <section id="testimonios" class="section-tint">
             <div class="container">
+                <span class="section-eyebrow center">Experiencias Reales</span>
                 <h2>Lo que dicen nuestros clientes</h2>
                 <div class="testimonials-grid">
-                    <div class="testimonial-card">
+                    <figure class="testimonial-card">
                         <div class="stars" aria-label="Calificación de 5 sobre 5 estrellas">★★★★★</div>
-                        <p>"El abogado Sergio me asesoró en un proceso de sucesión muy complejo. Su profesionalismo y claridad me dieron mucha tranquilidad desde el primer día. Totalmente recomendado en Chinácota."</p>
-                        <h4>— María G. | Proceso de Sucesión</h4>
-                    </div>
-                    <div class="testimonial-card">
+                        <blockquote>
+                            <p>"El abogado Sergio me asesoró en un proceso de sucesión muy complejo. Su profesionalismo y claridad me dieron mucha tranquilidad desde el primer día. Totalmente recomendado en Chinácota."</p>
+                        </blockquote>
+                        <figcaption>
+                            <strong>María G.*</strong>
+                            <span>Proceso de Sucesión · Chinácota, 2025</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card">
                         <div class="stars" aria-label="Calificación de 5 sobre 5 estrellas">★★★★★</div>
-                        <p>"Excelente profesional. Logramos resolver una reclamación laboral que llevaba meses estancada. Siempre estuvo atento a responder mis llamadas y explicarme cada avance."</p>
-                        <h4>— Carlos R. | Reclamación Laboral</h4>
-                    </div>
-                    <div class="testimonial-card">
+                        <blockquote>
+                            <p>"Excelente profesional. Logramos resolver una reclamación laboral que llevaba meses estancada. Siempre estuvo atento a responder mis llamadas y explicarme cada avance."</p>
+                        </blockquote>
+                        <figcaption>
+                            <strong>Carlos R.*</strong>
+                            <span>Reclamación Laboral · Norte de Santander, 2025</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card">
                         <div class="stars" aria-label="Calificación de 5 sobre 5 estrellas">★★★★★</div>
-                        <p>"Acudí a su oficina por un trámite familiar urgente. La respuesta fue inmediata y el trato muy humano. Uno siente que de verdad se compromete con la defensa del caso."</p>
-                        <h4>— Elena M. | Derecho de Familia</h4>
-                    </div>
+                        <blockquote>
+                            <p>"Acudí a su oficina por un trámite familiar urgente. La respuesta fue inmediata y el trato muy humano. Uno siente que de verdad se compromete con la defensa del caso."</p>
+                        </blockquote>
+                        <figcaption>
+                            <strong>Elena M.*</strong>
+                            <span>Derecho de Familia · Chinácota, 2026</span>
+                        </figcaption>
+                    </figure>
                 </div>
+                <p class="confidentiality-footnote">* Nombres abreviados en cumplimiento del deber de reserva y secreto profesional.</p>
             </div>
         </section>
 
         <!-- CTA INTERMEDIO -->
         <section class="cta-section">
             <div class="container text-center">
-                <h2>¿Necesita ayuda con un caso similar?</h2>
-                <p>No deje vencer términos legales. La primera orientación jurídica es fundamental para proteger su patrimonio y tranquilidad.</p>
-                <a href="https://wa.me/573124677592" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Hable con nosotros hoy mismo</a>
+                <h2>¿Necesita orientación jurídica oportuna?</h2>
+                <p>No deje vencer términos legales. Una consulta temprana es clave para proteger su patrimonio, su libertad y su tranquilidad.</p>
+                <a href="https://wa.me/573124677592?text=Hola%20Dr.%20Sergio%20Jaimes%2C%20deseo%20solicitar%20una%20evaluaci%C3%B3n%20jur%C3%ADdica." class="btn btn-primary" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp Ahora</a>
             </div>
         </section>
 
         <!-- PREGUNTAS FRECUENTES (FAQ) -->
-        <section id="faq" class="faq-section">
+        <section id="faq" class="section-light">
             <div class="container">
+                <span class="section-eyebrow center">Resolvemos sus dudas</span>
                 <h2>Preguntas Frecuentes</h2>
                 <div class="faq-container">
                     <div class="faq-item">
                         <button type="button" class="faq-question" aria-expanded="false">
                             <span>¿La primera evaluación de mi caso tiene costo?</span>
-                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
                         </button>
                         <div class="faq-answer">
                             <p>La primera evaluación inicial de su caso no tiene costo. Escucharemos su situación, analizaremos la viabilidad jurídica y le indicaremos los pasos a seguir junto con una propuesta clara de honorarios.</p>
                         </div>
                     </div>
+
                     <div class="faq-item">
                         <button type="button" class="faq-question" aria-expanded="false">
                             <span>¿Cómo me mantendrán informado de mi proceso?</span>
-                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
                         </button>
                         <div class="faq-answer">
                             <p>Mantenemos comunicación constante vía WhatsApp, correo electrónico o llamadas telefónicas, según su preferencia. Usted recibirá reportes oportunos de cada actuación ante juzgados o entidades.</p>
                         </div>
                     </div>
+
                     <div class="faq-item">
                         <button type="button" class="faq-question" aria-expanded="false">
                             <span>¿Atienden casos de urgencia o fuera de Chinácota?</span>
-                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
                         </button>
                         <div class="faq-answer">
                             <p>Sí, atendemos situaciones penales, familiares o laborales urgentes y gestionamos trámites en Cúcuta y municipios de Norte de Santander. Puede marcar la casilla de urgencia en el formulario o llamarnos directamente.</p>
@@ -298,29 +518,55 @@
         </section>
 
         <!-- UBICACIÓN -->
-        <section id="ubicacion" class="location-section">
+        <section id="ubicacion" class="section-tint">
             <div class="container">
-                <h2>Visite Mi Oficina</h2>
-                <p class="location-subtitle">Ubicados en el centro de Chinácota, listos para atenderle de forma confidencial.</p>
+                <span class="section-eyebrow center">Atención Presencial y Virtual</span>
+                <h2>Visite Nuestra Oficina</h2>
+                <p class="section-desc">Ubicados en el centro de Chinácota para brindarle atención personalizada y confidencial.</p>
                 <div class="location-content">
                     <div class="location-details">
                         <h3>Información de Contacto</h3>
-                        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Cl. 5 #3-37, Chinácota, Norte de Santander</p>
-                        <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+573124677592">+57 312 467 7592</a></p>
-                        <p><i class="fab fa-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/573124677592" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a></p>
-                        <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:jaimessergio707@gmail.com">jaimessergio707@gmail.com</a></p>
-                        <h4>Horario de Atención</h4>
-                        <p>Lunes a Viernes: 8:00 AM - 5:00 PM</p>
-                        <p>Sábados: 9:00 AM - 12:00 PM (Previa Cita)</p>
+                        <ul class="contact-list">
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Cl. 5 #3-37, Chinácota, Norte de Santander</span>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <a href="tel:+573124677592">+57 312 467 7592</a>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                                </svg>
+                                <a href="https://wa.me/573124677592?text=Hola%20Dr.%20Sergio%20Jaimes%2C%20deseo%20solicitar%20una%20evaluaci%C3%B3n%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                <a href="mailto:jaimessergio707@gmail.com">jaimessergio707@gmail.com</a>
+                            </li>
+                        </ul>
+
+                        <h3>Horario de Atención</h3>
+                        <p class="schedule-line"><strong>Lunes a Viernes:</strong> 8:00 AM – 5:00 PM</p>
+                        <p class="schedule-line"><strong>Sábados:</strong> 9:00 AM – 12:00 PM (Previa Cita)</p>
                     </div>
                     <div class="location-map">
-                        <iframe 
+                        <iframe
                             title="Mapa de la oficina del abogado Sergio Jaimes en Chinácota"
-                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d247.16911903167335!2d-72.6007133!3d7.6069479!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e6631000dc9d85f%3A0x108d6ea568c8a1de!2sAbogados%20Asociados!5e0!3m2!1ses-419!2sco!4v1761166222319!5m2!1ses-419!2sco" 
-                            width="100%" 
-                            height="450" 
-                            allowfullscreen="" 
-                            loading="lazy" 
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d247.16911903167335!2d-72.6007133!3d7.6069479!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e6631000dc9d85f%3A0x108d6ea568c8a1de!2sAbogados%20Asociados!5e0!3m2!1ses-419!2sco!4v1761166222319!5m2!1ses-419!2sco"
+                            width="100%"
+                            height="420"
+                            allowfullscreen=""
+                            loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade">
                         </iframe>
                     </div>
@@ -328,35 +574,44 @@
             </div>
         </section>
 
-        <!-- FORMULARIO OPTIMIZADO -->
-        <section id="contacto" class="contact-section">
+        <!-- FORMULARIO DE CONTACTO -->
+        <section id="contacto" class="section-light">
             <div class="container">
+                <span class="section-eyebrow center">Consulta Confidencial</span>
                 <h2>Evaluación Gratuita de su Caso</h2>
-                <p>Complete el formulario detallando su situación. Su información está protegida bajo secreto profesional y confidencialidad.</p>
+                <p class="section-desc">Complete el formulario detallando su situación. Su información está protegida bajo secreto profesional y confidencialidad.</p>
+
                 <form id="contactForm" class="contact-form" action="https://formspree.io/f/xeordvep" method="POST">
-                    <!-- Campo Honeypot Antispam (oculto para usuarios reales) -->
+                    <!-- Campo Honeypot Antispam -->
                     <input type="text" name="_gotcha" class="honeypot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                     <div class="form-row">
                         <div class="form-group half">
-                            <input type="text" name="Nombre" placeholder="Su Nombre Completo" autocomplete="name" required>
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="Nombre" placeholder="Ej. Juan Carlos Pérez" autocomplete="name" required>
                         </div>
                         <div class="form-group half">
-                            <input type="tel" name="Teléfono" placeholder="Su Teléfono (Ej. 312 467 7592)" autocomplete="tel" required>
+                            <label for="telefono">Teléfono o WhatsApp *</label>
+                            <input type="tel" id="telefono" name="Teléfono" inputmode="tel" placeholder="Ej. 312 467 7592" autocomplete="tel" required>
                         </div>
                     </div>
+
                     <div class="form-row">
                         <div class="form-group half">
-                            <input type="email" name="Email" placeholder="Su Correo Electrónico" autocomplete="email" required>
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" name="Email" placeholder="correo@ejemplo.com" autocomplete="email" required>
                         </div>
                         <div class="form-group half">
-                            <input type="text" name="Ciudad" placeholder="Ciudad o Municipio (Ej. Chinácota)" autocomplete="address-level2" required>
+                            <label for="ciudad">Ciudad o municipio *</label>
+                            <input type="text" id="ciudad" name="Ciudad" placeholder="Ej. Chinácota" autocomplete="address-level2" required>
                         </div>
                     </div>
+
                     <div class="form-row">
                         <div class="form-group half select-wrapper">
-                            <select id="areaJuridica" name="AreaJuridica" aria-label="Área Jurídica del Caso" required>
-                                <option value="" disabled selected>Área Jurídica del Caso</option>
+                            <label for="areaJuridica">Área jurídica del caso *</label>
+                            <select id="areaJuridica" name="AreaJuridica" required>
+                                <option value="" disabled selected>Seleccione una especialidad</option>
                                 <option value="Civil">Derecho Civil</option>
                                 <option value="Familiar">Derecho Familiar</option>
                                 <option value="Laboral">Derecho Laboral</option>
@@ -365,28 +620,39 @@
                             </select>
                         </div>
                         <div class="form-group half select-wrapper">
-                            <select name="MetodoContacto" aria-label="Preferencia de Contacto" required>
-                                <option value="" disabled selected>Preferencia de Contacto</option>
+                            <label for="metodoContacto">Preferencia de contacto *</label>
+                            <select id="metodoContacto" name="MetodoContacto" required>
+                                <option value="" disabled selected>¿Cómo prefiere que le contactemos?</option>
                                 <option value="WhatsApp">Vía WhatsApp</option>
                                 <option value="Llamada">Llamada Telefónica</option>
                                 <option value="Correo">Correo Electrónico</option>
                             </select>
                         </div>
                     </div>
+
                     <div class="form-group checkbox-group">
                         <input type="checkbox" id="urgente" name="EsUrgente" value="Sí">
                         <label for="urgente">Marque esta casilla si su caso es una urgencia legal.</label>
                     </div>
+
                     <div id="urgentAlert" class="urgent-alert" hidden>
-                        <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
-                        <span>Si requiere asistencia inmediata (capturas, vencimiento de términos hoy o medidas urgentes), le recomendamos <a href="tel:+573124677592">llamar ahora</a> o <a href="https://wa.me/573124677592" target="_blank" rel="noopener noreferrer">escribir por WhatsApp</a> directamente.</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                            <line x1="12" y1="9" x2="12" y2="13"></line>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                        <span>Si requiere asistencia inmediata (capturas, vencimiento de términos hoy o medidas urgentes), le recomendamos <a href="tel:+573124677592">llamar ahora</a> o <a href="https://wa.me/573124677592?text=Hola%20Dr.%20Sergio%20Jaimes%2C%20tengo%20una%20urgencia%20legal%20y%20requiero%20asesor%C3%ADa%20inmediata." target="_blank" rel="noopener noreferrer">escribir por WhatsApp</a> directamente.</span>
                     </div>
+
                     <div class="form-group">
-                        <textarea id="mensajeCaso" name="Mensaje" rows="6" placeholder="Describa brevemente su caso" required></textarea>
+                        <label for="mensajeCaso">Descripción breve del caso *</label>
+                        <textarea id="mensajeCaso" name="Mensaje" rows="6" placeholder="Explique brevemente los hechos relevantes, fechas aproximadas y qué solución busca." required></textarea>
                     </div>
+
                     <p class="privacy-note">
                         <small>Al enviar este formulario autoriza el tratamiento de sus datos personales conforme a la Ley 1581 de 2012 y nuestra <button type="button" class="link-btn" id="openPrivacyModal">Política de Tratamiento de Datos Personales</button>.</small>
                     </p>
+
                     <button type="submit" id="submitBtn" class="btn btn-primary">Solicitar Evaluación de mi Caso</button>
                     <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
                 </form>
@@ -408,43 +674,45 @@
         </div>
     </div>
 
-    <!-- FOOTER OPTIMIZADO -->
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer-content">
             <div class="footer-about">
-                <h4>Abogado Sergio Jaimes</h4>
-                <p>Comprometido con la defensa jurídica transparente y rigurosa para los ciudadanos y empresas de Chinácota y Norte de Santander.</p>
+                <h3 class="footer-heading">Abogado Sergio Jaimes</h3>
+                <p>Defensa jurídica transparente, ética y rigurosa para los ciudadanos y empresas de Chinácota y Norte de Santander.</p>
             </div>
             <div class="footer-links">
-                <h4>Enlaces Rápidos</h4>
+                <h3 class="footer-heading">Enlaces Rápidos</h3>
                 <ul>
                     <li><a href="#sobre-mi">Perfil Profesional</a></li>
                     <li><a href="#servicios">Áreas de Práctica</a></li>
+                    <li><a href="#proceso">Metodología</a></li>
                     <li><a href="#faq">Preguntas Frecuentes</a></li>
                     <li><a href="#ubicacion">Ubicación</a></li>
-                    <li><a href="#contacto">Evaluación Gratuita</a></li>
                     <li><button type="button" class="link-btn footer-privacy-trigger">Política de Datos</button></li>
                 </ul>
             </div>
             <div class="footer-contact-info">
-                <h4>Contacto</h4>
+                <h3 class="footer-heading">Contacto Directo</h3>
                 <ul>
-                    <li><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+573124677592">+57 312 467 7592</a></li>
-                    <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:jaimessergio707@gmail.com">jaimessergio707@gmail.com</a></li>
-                    <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Cl. 5 #3-37, Chinácota</li>
+                    <li><a href="tel:+573124677592">+57 312 467 7592</a></li>
+                    <li><a href="mailto:jaimessergio707@gmail.com">jaimessergio707@gmail.com</a></li>
+                    <li>Cl. 5 #3-37, Chinácota, N. de S.</li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Sergio Jaimes. Todos los derechos reservados. | Diseño por <a href="https://codematehub.com/" target="_blank" rel="noopener noreferrer">CodeMate</a></p>
+            <p>&copy; 2026 Sergio Jaimes - Asesoría Legal. Todos los derechos reservados. | Diseño por <a href="https://codematehub.com/" target="_blank" rel="noopener noreferrer">CodeMate</a></p>
         </div>
     </footer>
 
     <!-- BOTÓN FLOTANTE WHATSAPP -->
-    <a href="https://wa.me/573124677592" class="float-wa" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
-        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    <a href="https://wa.me/573124677592?text=Hola%20Dr.%20Sergio%20Jaimes%2C%20deseo%20solicitar%20una%20evaluaci%C3%B3n%20jur%C3%ADdica." class="float-wa" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.98-1.29-4.93-4.3-5.08-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.71-.17 1.39z"></path>
+        </svg>
     </a>
 
-    <script src="script.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
